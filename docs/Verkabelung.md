@@ -1,6 +1,6 @@
 # Verkabelung
 
-> **Warnung bei PoE:** Bei Speisung über LAN darf kein USB-Anschluss und kein USB-Seriell-Adapter
+> **Warnung bei PoE:** Bei Speisung über LAN darf sehr oft kein USB-Anschluss und kein USB-Seriell-Adapter
 > verbunden sein. Erst das LAN-Kabel abziehen, dann USB einstecken.
 
 ## Teile

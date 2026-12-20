@@ -1,7 +1,7 @@
 # Installation
 
 ## 1. Richtige Datei wählen
-Für das erste Flashen brauchst du die Datei `gps-ntp-1.3-<board>-komplett.bin` aus dem Ordner
+Für das erste Flashen brauchst du die Datei `gps-ntp-1.4-<board>-komplett.bin` aus dem Ordner
 `firmware`. Welche Kennung (`<board>`) zu welchem Board gehört, steht in der [Übersicht](../README.md).
 S3 und ESP32 brauchen mindestens 4 MB Flash.
 
@@ -56,6 +56,17 @@ Vorgabe ist jeweils „nicht ändern“.
 
 Ob der Empfänger die Werte übernommen hat, zeigt der Reiter **GPS-Chip**.
 
+## Update-Prüfung über GitHub (optional)
+Ab Werk ist unter **Einstellungen, Updates** das Repository `DM2HEY/GPS-NTP-Server` eingetragen (Feld leeren = keine Prüfung).
+Das Gerät fragt alle 6 Stunden nach der neuesten Version. Gibt es eine neuere, erscheint neben dem Titel
+ein Symbol ⬆, und unter **Einstellungen, Update über GitHub** lässt sie sich mit einem Klick installieren
+(nur mit gesetztem Web-Kennwort). Die Prüfung braucht eine Internetverbindung und die GPS-Uhrzeit.
+
+Für den Betreiber des Repositorys: Ein **Release** anlegen, dessen Tag der Versionsnummer entspricht
+(`1.5` oder `v1.5`), und alle `-update.bin`-Dateien als Anhänge hochladen, unverändert benannt
+(`gps-ntp-1.5-p4-update.bin` usw.). Das Gerät lädt die Datei, die zu seinem Board gehört.
+
 ## Kennwort löschen oder vergessen
-* Angemeldet: **Einstellungen, Web-Zugang, Kennwort löschen**.
+* Angemeldet: **Einstellungen, Web-Zugang**: aktuelles Kennwort eingeben und **Kennwort löschen** klicken.
+* Ein neues Kennwort muss zur Sicherheit zweimal eingegeben werden.
 * Vergessen: in esptool-js **Erase Flash**, dann neu flashen (alle Einstellungen gehen verloren).
